@@ -1,0 +1,18 @@
+# Virtual Environments (Jangan pernah di-push)
+venv_ta/
+env_labeling/
+
+# Datasets & Weights (Mencegah repo bengkak dan error limit 100MB)
+TA_Dog_Dataset_Final_Cleaned/
+TA_Dog_Dataset_Final/
+raw_dataset/
+*Dataset/
+*.pt
+
+# Folder tidak penting / sampah
+Junk/
+runs/
+
+# Mac OS system files
+.DS_Store
+__MACOSX

@@ -1,0 +1,21 @@
+{
+  "categories": [
+    {
+      "id": 0,
+      "name": "alert"
+    },
+    {
+      "id": 1,
+      "name": "angry"
+    },
+    {
+      "id": 2,
+      "name": "happy"
+    }
+  ],
+  "info": {
+    "year": 2026,
+    "version": "1.0",
+    "contributor": "Label Studio"
+  }
+}

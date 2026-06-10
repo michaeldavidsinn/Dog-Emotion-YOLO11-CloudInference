@@ -1,0 +1,8 @@
+names:
+  0: alert
+  1: angry
+  2: happy
+path: /Users/michaeldavidsin/Desktop/TA_Michael/TA_Dog_Dataset_Final_Cleaned
+test: test/images
+train: train/images
+val: valid/images
